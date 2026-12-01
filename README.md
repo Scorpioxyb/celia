@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/celia-logo.png" alt="Celia" width="320"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/celia-lockup-dark.svg"><img src="assets/celia-lockup-light.svg" alt="Celia" width="320"></picture></p>
 
 <p align="center"><b>外贸业务员的客户开发与跟进工作台</b><br>数据留在你的 Mac 上，AI 助手帮你研究客户、写邮件并发出、提醒跟进——做过的每件事都有记录，可以撤销。</p>
 
