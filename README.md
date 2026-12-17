@@ -2,7 +2,7 @@
 
 <p align="center"><b>外贸业务员的客户开发与跟进工作台</b><br>数据留在你的 Mac 上，AI 助手帮你研究客户、写邮件并发出、提醒跟进——做过的每件事都有记录，可以撤销。</p>
 
-<p align="center"><a href="../../releases/latest"><b>下载 Celia（macOS · Apple 芯片）</b></a> · <a href="GUIDE.md">使用指南</a> · <a href="INSTALL.md">安装说明</a> · <a href="PRIVACY.md">数据与隐私</a> · <a href="FAQ.md">常见问题</a></p>
+<p align="center"><a href="../../releases/latest"><b>下载 Celia（macOS · Apple 芯片）</b></a> · <a href="https://github.com/Scorpioxyb/celia/releases/tag/web-v0.0.9.32"><b>网页版（Windows / Mac）</b></a> · <a href="GUIDE.md">使用指南</a> · <a href="INSTALL.md">安装说明</a> · <a href="PRIVACY.md">数据与隐私</a> · <a href="FAQ.md">常见问题</a></p>
 
 ---
 
@@ -63,9 +63,11 @@ Celia 是一个装在 Mac 上的桌面应用，为制造业外贸业务员设计
 
 下载 `Celia-版本号-arm64.dmg`，拖进「应用程序」。由于当前版本没有苹果公证，首次打开需要在系统设置里点一次「仍要打开」，步骤见 [安装说明](INSTALL.md)。下载后建议按 [校验说明](VERIFY.md) 核对文件指纹。
 
+**Windows，或者想在浏览器里用：** 装[网页版](https://github.com/Scorpioxyb/celia/releases/tag/web-v0.0.9.32)（Mac 和 Windows 都有）。它同样在你自己的电脑上运行，资料和桌面版分开，从空资料开始，见[网页版说明](guide/11-web.md)。
+
 ## 当前状态与边界
 
-- 当前版本见 [发布页](../../releases/latest)，**早期版本**，仅支持 macOS（Apple 芯片）。
+- 当前版本见 [发布页](../../releases/latest)，**早期版本**。桌面版仅支持 macOS（Apple 芯片）；网页版支持 Apple 芯片的 Mac 和 64 位 Windows。
 - 功能已用示例数据和自动化测试验证；**真实邮箱收发、除 DeepSeek 以外的模型服务、LinkedIn 功能尚未在大量真实使用中验证**，请先用不重要的数据和小量邮件试用，并定期备份 `~/.celia`。
 - 未经苹果公证，因此首次打开需要手动允许。
 - 领英相关功能使用你自己的专用浏览器资料，助手可以直接发私信；自动化访问可能触及领英的使用条款，**由你自行承担账号风险**，详见 [FAQ](FAQ.md)。
